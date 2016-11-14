@@ -39,7 +39,7 @@ HTML, CSS, JS, ANGULAR, JQ, BOOTSTRAP
 Server Side:  
 NODE.JS  
 data base:    
-SQL SERVER
+SQL SERVER  
 **Work Environment:**  
 
 
