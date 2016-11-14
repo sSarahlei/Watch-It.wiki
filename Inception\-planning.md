@@ -41,6 +41,8 @@ data base:
 SQL SERVER
 **Work Environment:**
 
+**Distribution of application:**
+using heroku.com
 
 
 
