@@ -49,6 +49,17 @@ using heroku.com
 **Code sharing**  
 through github.com  
 
+**Planning and preliminary evaluation:**  
+1.Characterization of the system according to customer requirements-1 week.  
+2.Dividing project into tasks and dividing it within the team- day.  
+3.Building the data-base  
+4.Preliminary design of system- two weeks.  
+5.Building system functionality -4 weeks.  
+6.Validation of the system- 1 week.  
+7.Correction of issues found during testing- 1 week.  
+8.Meeting  with the customer and the final completion of the project- 1 week.  
+9.launching project.  
+
 
 
 
