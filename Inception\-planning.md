@@ -7,12 +7,12 @@ At the beginning of the development process we will work as a full team and set 
 
 **Risk Management:**
 
-The risks which could arise are:
-1. Misunderstanding of the customer requirements.
-2. Change of customer requirements - additions and last minute changes.
-3. Failure in meeting the timetable.
-4. Display compatibility issues.
-5. Security issues.
+The risks which could arise are:  
+1. Misunderstanding of the customer requirements.  
+2. Change of customer requirements - additions and last minute changes.  
+3. Failure in meeting the timetable.  
+4. Display compatibility issues.  
+5. Security issues.  
 
 **How can reduce/deal with them?**
 
