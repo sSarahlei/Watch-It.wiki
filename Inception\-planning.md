@@ -1,4 +1,6 @@
- **Details on method development:**</Br>
+ **Details on method development:**
+
+
 The working team is of five programmers.
 At the beginning of the development process we will work as a full team and set tasks and targets.In addition we will plan the timetable.From then on, the rest of the development process will be carried out singly or in pairs depending on the difficulty of the task.
 
