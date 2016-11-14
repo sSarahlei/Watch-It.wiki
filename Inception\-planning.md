@@ -58,7 +58,7 @@ through github.com
 6.Validation of the system- 1 week.  
 7.Correction of issues found during testing- 1 week.  
 8.Meeting  with the customer and the final completion of the project- 1 week.  
-9.launching project.  
+9.launching project to 'air'.  
 
 **Coding Conventions**  
 
