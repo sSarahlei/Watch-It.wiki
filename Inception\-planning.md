@@ -21,6 +21,31 @@ In order to deal with the risk of not meeting deadlines - we will plan the sched
 We will set meetings of the team members to assess the progress of the project. The Compatibility issue  will solve with libraries and various technologies designed to solve these problems. We will solve the problem of security through secure purchase so that the customer can buy without fear of exposing their personal information.
 
 
+**Built of product:**
+The product is designed as a web application. 
+**User Experience** - Description on the initial user interface:
+management:
+ Watch supply management page that has functions of  add new watch, delete, update, generating reports.
+Display management page - where you can control the display of the watch on the site.
+Order management page where an order can be sent to the agent.
+**client:**
+Display pages of the watchs.
+Order form.
+Producing catalogs.
+**Technologies:**
+Client-side:
+HTML, CSS, JS, ANGULAR, JQ, BOOTSTRAP
+Server Side:
+NODE.JS
+data base:
+SQL SERVER
+**Work Environment:**
+
+
+
+
+
+
 
 
 
