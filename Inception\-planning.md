@@ -34,19 +34,20 @@ Display pages of the watches.
 Order form.  
 Producing catalogs.  
 **Technologies:**  
-Client-side:
-HTML, CSS, JS, ANGULAR, JQ, BOOTSTRAP
-Server Side:
-NODE.JS
-data base:
+Client-side:  
+HTML, CSS, JS, ANGULAR, JQ, BOOTSTRAP  
+Server Side:  
+NODE.JS  
+data base:    
 SQL SERVER
-**Work Environment:**
+**Work Environment:**  
 
-**Distribution of application:**
-using heroku.com
 
-**Code sharing**
-through github.com
+**Distribution of application:**  
+using heroku.com  
+
+**Code sharing**  
+through github.com  
 
 
 
