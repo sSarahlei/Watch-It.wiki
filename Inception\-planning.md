@@ -25,7 +25,7 @@ We will set meetings of the team members to assess the progress of the project. 
 
 The product is designed as a web application.   
 **User Experience** - Description on the initial user interface:
-management:
+management:  
  Watch supply management page that has functions of  add new watch, delete, update, generating reports.
 Display management page - where you can control the display of the watch on the site.
 Order management page where an order can be sent to the agent.
