@@ -29,7 +29,7 @@ management:
 Display management page - where you can control the display of the watch on the site.
 Order management page where an order can be sent to the agent.
 **client:**
-Display pages of the watchs.
+Display pages of the watchקs.
 Order form.
 Producing catalogs.
 **Technologies:**
@@ -43,6 +43,9 @@ SQL SERVER
 
 **Distribution of application:**
 using heroku.com
+
+**Code sharing**
+through github.com
 
 
 
