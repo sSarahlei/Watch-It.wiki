@@ -22,7 +22,8 @@ We will set meetings of the team members to assess the progress of the project. 
 
 
 **Built of product:**
-The product is designed as a web application. 
+
+The product is designed as a web application.   
 **User Experience** - Description on the initial user interface:
 management:
  Watch supply management page that has functions of  add new watch, delete, update, generating reports.
