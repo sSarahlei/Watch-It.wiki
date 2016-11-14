@@ -60,6 +60,10 @@ through github.com
 8.Meeting  with the customer and the final completion of the project- 1 week.  
 9.launching project.  
 
+**Coding Conventions**  
+
+**Product's main components:**  
+![diagram](https://drive.google.com/open?id=0B6zy4sDn99YSMnBUOW9ZNnhsWVk)
 
 
 
