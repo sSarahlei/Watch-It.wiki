@@ -12,7 +12,7 @@ All members of our team are fourth year student college of the Azrieli- Jerusale
 
 
 our customer:
-shaon bacatalog- a company that specialized in marketing and selling  watches through the internet. the company is aiming mostly at the Chareidi sector.
+shaon bacatalog- a company that specialized in marketing and selling  watches through catalogs . the company is aiming mostly at the Chareidi sector.
 
 Other people who are interested in our project:
 Potential Chareidi buyers who at looking to have an attractive shopping experience without inappropriate and unwanted advertising materiel. in addition it will interest people looking to buy the same watches at a competitive prices.
