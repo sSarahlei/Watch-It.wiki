@@ -75,7 +75,7 @@ through github.com
 Google JavaScript
 
 **Product's main components:**  
-![](https://photos.google.com/photo/AF1QipP1S58eLngsF3Qbk3DlYZka65Q2t-9Ln7W_7_gl)
+![diagram](https://drive.google.com/open?id=0B6zy4sDn99YSMnBUOW9ZNnhsWVk)
 
 
 
