@@ -75,7 +75,7 @@ through github.com
 Google JavaScript
 
 **Product's main components:**  
-https://drive.google.com/open?id=0B6zy4sDn99YSSkw1ejllMEktNzA
+https://drive.google.com/open?id=0B6zy4sDn99YSMnBUOW9ZNnhsWVk
 
 
 
