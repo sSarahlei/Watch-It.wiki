@@ -1,9 +1,16 @@
  **Details on method development:**
-
 The working team is of five programmers.
 At the beginning of the development process we will work as a full team and set tasks and targets.In addition we will plan the timetable.From then on, the rest of the development process will be carried out singly or in pairs depending on the difficulty of the task.
 
 **General list of product features:**
+* * login  
+* Add/Edit/Delete watch  
+* Edit design 
+* Do a report  
+* Send orders to agent  
+* Order a watch  
+* Send messages when a new order is created    
+* Create a catalog   
 
 **Risk Management:**
 
@@ -43,6 +50,7 @@ SQL SERVER
 
  
 **Work Environment:**  
+Visual Studio(Note:this decision is not final )
 
 
 **Distribution of application:**  
@@ -63,6 +71,7 @@ through github.com
 9.launching project to 'air'.  
 
 **Coding Conventions**  
+Google JavaScript
 
 **Product's main components:**  
 ![diagram](https://drive.google.com/open?id=0B6zy4sDn99YSMnBUOW9ZNnhsWVk)
