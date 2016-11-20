@@ -18,7 +18,11 @@
   
 ![](https://github.com/sSarahlei/Watch-It/blob/master/use%20case.png)
   
-**3.	תרחישי שימוש פורמאליים עיקריים**
+**3.	תרחישי שימוש פורמאליים עיקריים**  
+חיפוש שעון :UC1
+
+
+
 
   
 
