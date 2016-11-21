@@ -41,7 +41,7 @@
   
 **2.2. תרשים סיכום של תרחישי השימוש במערכת (UML)**
 
-![](https://github.com/sSarahlei/Watch-It/blob/master/use%20case.png)
+![](https://github.com/sSarahlei/Watch-It/blob/master/use-case2.png)
   
 **2.3.	תרחישי שימוש פורמאליים עיקריים**     
 
