@@ -163,6 +163,7 @@ ANGULAR, NODEJS, HTML, CSS.
 ָָ**דרישות חומרה**
 
 מחשב להריץ עליו את התוכנה
+
 **4.4 ממשקי משתמשים-אב טיפוס**
 
 **[ממשק מנהל MANAGER INTERFACE](https://github.com/sSarahlei/Watch-It/blob/master/docs/Untitled_20161122_090946.pdf)**
