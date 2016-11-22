@@ -159,7 +159,7 @@ MVC
 
 **[ממשק מנהל MANAGER INTERFACE](Untitled_20161122_090946.pdf)**
 
-**[ממשק צרכן BUYER INTERFACE](https://github.com/sSarahlei/Watch-It/upload/master/docs/filename-1.pdf)**
+**[ממשק צרכן BUYER INTERFACE](https://github.com/sSarahlei/Watch-It/upload/master/docs)**
 
 
 **5.רשימת דרישות לבירור נוסף**
