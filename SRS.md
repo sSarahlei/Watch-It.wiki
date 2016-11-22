@@ -157,7 +157,7 @@ MVC
 
 **4.4 ממשקי משתמשים-אב טיפוס**
 
-**[ממשק מנהל MANAGER INTERFACE](Untitled_20161122_090946.pdf)**
+**[ממשק מנהל MANAGER INTERFACE](https://github.com/sSarahlei/Watch-It/blob/master/docs/Untitled_20161122_090946.pdf)**
 
 **[ממשק צרכן BUYER INTERFACE](https://github.com/sSarahlei/Watch-It/blob/master/docs/filename-1.pdf)**
 
