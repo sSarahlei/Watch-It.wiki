@@ -23,10 +23,14 @@
 *יצירת קשר עם ספק  
 סיכון עקרי:  
 *תשלום דרך pay-pal  
-תרשימי תיכון:  
-  
+**תרשימי תיכון:**    
 [Deployment Diagram](cc)  
 [State Chart](cc)    
 [CRC Cards & Class](cc)
+**ניהול סיכונים**
+[Risk managment](cc)
+
+**מדריך למשתמש:**
+[user manual](cc)
 
 
