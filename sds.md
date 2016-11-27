@@ -33,6 +33,9 @@
 [Risk managment](cc)  
 
 **מדריך למשתמש:**  
-[user manual](cc)  
+[user manual](cc)    
+
+**תוצאות סקר תיכון**
+[survey results](cc)
 
 
