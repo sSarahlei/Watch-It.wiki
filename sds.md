@@ -22,15 +22,16 @@
 סיכון עיקרי:  
 *יצירת קשר עם ספק  
 סיכון עקרי:  
-*תשלום דרך pay-pal  
-**תרשימי תיכון:**    
-[Deployment Diagram](cc)  
-[State Chart](cc)    
-[CRC Cards & Class](cc)
-**ניהול סיכונים**
-[Risk managment](cc)
+*תשלום דרך pay-pal    
+**תרשימי תיכון:**      
+[Deployment Diagram](cc)    
+[State Chart](cc)      
+[CRC Cards & Class](cc)  
 
-**מדריך למשתמש:**
-[user manual](cc)
+**ניהול סיכונים**  
+[Risk managment](cc)  
+
+**מדריך למשתמש:**  
+[user manual](cc)  
 
 
