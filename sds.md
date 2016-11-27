@@ -23,7 +23,6 @@
 *יצירת קשר עם ספק  
 סיכון עקרי:  
 *תשלום דרך pay-pal  
-
-[Deployment Diagram]
+[Deployment Diagram](cc)
 
 
