@@ -40,6 +40,18 @@
    סיכון עיקרי:  
 ***  
 **3. שמירת נתונים \ אחסון - Persistence**
+נשתמש בשני צורות אחסון נתונים:
+MONGO:
+ניצור מודל עבור האובייקטים הבאים:
+watch
+messege
+order
+firma
+user
+WEB STORAGE:
+ניצור מודל עבור האובייקטים הבאים:
+shoppping cart
+Item
 
 
 ***  
