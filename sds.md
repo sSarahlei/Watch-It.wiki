@@ -67,7 +67,7 @@ Item
 **תרשימי תיכון:**      
 [Deployment Diagram](cc)    
 [State Chart](cc)      
-[CRC Cards & Class](cc) https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf   
+[CRC Cards & Class](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)    
 
 **ניהול סיכונים**  
 [Risk managment](cc)  
