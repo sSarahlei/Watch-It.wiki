@@ -91,7 +91,7 @@ Item
 [CRC Cards & Class](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)    
 
 **ניהול סיכונים**  
-[Risk managment](cc) 
+[Risk managment](https://github.com/sSarahlei/Watch-It/blob/master/RiskManagment.docx) 
 
 **מדריך למשתמש:**  
 [user manual](cc)    
