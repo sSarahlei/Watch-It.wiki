@@ -70,13 +70,18 @@ Item
 
 ***
 
+**תיעוד** 
+
+***
+
+
 **תרשימי תיכון:**      
 [Deployment Diagram](cc)    
 [State Chart](cc)      
 [CRC Cards & Class](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)    
 
 **ניהול סיכונים**  
-[Risk managment](cc)  
+[Risk managment](cc) 
 
 **מדריך למשתמש:**  
 [user manual](cc)    
