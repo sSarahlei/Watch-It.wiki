@@ -77,6 +77,10 @@ Item
 
 **Non-functional requirments**
 
+Accessibility: Easy and simple to use design for a better user experience.
+Backup: Ensure our database safety in case of a data loss event.
+Compatibility: Supporting as many browsers from different platforms.
+Price: Free of charge, anyone can use it.
 ***
 
 **System Primary Documentation:**  
