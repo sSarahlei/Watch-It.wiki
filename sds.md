@@ -27,8 +27,8 @@ Significant risk: Most of the team has yet to experience Managing DB and we must
 Significant risk: If the system does not respond quickly and pages upload slowly athe user's experience (UX) can be hurt   and fewer people will want to use the app,which could bring to the collapse of the business.    
 We will write a strong and efficient code to avoid this problem.  
 
-* **גישה מבוססת ווב על בסיס ספק PaaS למשל Microsoft Azure.**  
-סיכון עיקרי:  טרם התנסינו בכתיבת מחסנית מליאה מבוססת ווב. באמצעות אב-הטיפוס שאנחנו בונים והשרותים הניתנים ע"י הספק   (כגון אחסון נתונים) נוכל לספק פונקציונליות עיקרית בהקדם . 
+* **Web accessנ based on  PaaS provider, for example, Microsoft Azure.**  
+Significant risk:  We have not yet had experience writing web-based full stack. Through the prototype we build and the   services provided by the supplier (eg data storage) we'll be able to provide major functionality soon.   
       
 * **ניהול הרשאות**  
 סיכון עיקרי:ההרשאות לא יגודרו וינוהלו כראוי ואז הלקוח\המנהל יכנסו לאזור לו להם ויעשו בו נזקים משמעותיים וכן מידע חסוי     יכול לצאת החוצה. לשם כך נוסיף login לצרכן וlogin למנהל.  
