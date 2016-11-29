@@ -6,13 +6,15 @@ According to the use cases and the user stories we described on the SRS page bef
 This Document will describe the system architecture.
 ***
 
-**המטרות העיקריות של דפי התיכון:**  
-1.הפשטה של המערכת  באופנים שונים.  
-2.הכנה למימוש    
-3.בדיקת נכונות  
-4.בדיקתיות   
-5.יעילות  
-6.ניהול סיכונים שיכולים לעלות במהלך הפרויקט(ומניעתם)  
+**The goal of design page are:**
+
+Preparation for the realization of our software.
+Help us to split the tasks of the implementation between team members.
+Checking correctness of software design.
+Save coding cumbersome
+Realizing preparation clearly code
+Focus on the developments we should think about in advance, before we start coding.
+In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams. 
 
 ***
 
