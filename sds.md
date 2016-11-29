@@ -1,9 +1,9 @@
-<div dir="rtl">
-<div>
-</div>
-**מבוא**  
-מסמך זה מתאר בפירוט את ארכיטקטורת תוכנה ועיצוב עבור אפלקצית watch-it. מסמך זה יספק מספר תצוגות עיצוב של המערכת על מנת   להקל על תקשורת והבנה של המערכת.   
 
+**Introduction Document Goals**
+
+According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
+
+This Document will describe the system architecture.
 ***
 
 **המטרות העיקריות של דפי התיכון:**  
