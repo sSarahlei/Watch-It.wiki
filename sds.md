@@ -14,7 +14,7 @@ This Document will describe the system architecture.
 4. Save coding cumbersome  
 5. Realizing preparation clearly code  
 6. Focus on the developments we should think about in advance, before we start coding.  
-7.In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams.   
+7.In this document you will find several diagrams: Deployment diagram, CRC Cards& Class diagram and sequence diagrams.   
 
 ***
 
