@@ -27,7 +27,7 @@ Significant risk: Most of the team has yet to experience Managing DB and we must
 Significant risk: If the system does not respond quickly and pages upload slowly athe user's experience (UX) can be hurt   and fewer people will want to use the app,which could bring to the collapse of the business.    
 We will write a strong and efficient code to avoid this problem.  
 
-* **Web accessנ based on  PaaS provider, for example, Microsoft Azure.**  
+* **Web access based on  PaaS provider, for example, Microsoft Azure.**  
 Significant risk:  We have not yet had experience writing web-based full stack. Through the prototype we build and the   services provided by the supplier (eg data storage) we'll be able to provide major functionality soon.   
       
 * **Authorizations Management**  
@@ -89,9 +89,8 @@ Item
 ***
 
 **System Primary Documentation:**    
-Note:premissions-  
- 1-Manager     
- 2-costumer      
+**Note**: premissions- 1-Manager ,2-costumer  
+      
 [Documentation](https://github.com/sSarahlei/Watch-It/blob/master/Documentation.pdf)
 
 
