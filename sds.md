@@ -90,8 +90,8 @@ Item
 
 **System Primary Documentation:**    
 Note: Numbers in parentheses next to the function name refers to the authorization  
-1-management    
-2-client    
+1-Manager   
+2-consumer    
 [Documentation](https://github.com/sSarahlei/Watch-It/blob/master/Documentation.pdf)
 
 
