@@ -39,7 +39,8 @@ To avoid this problem we'll create separate login's for manager and buyers.
 סיכון עיקר: הסיכון במסירת מידע רגיש לאנשים שלא צריכים לקבל את הגישה אליו.ניצור sign-up כשכבה נוספת להגנה. 
    
 * **Payment via Credit Card**    
-   סיכון עיקרי: חשיפת נתונים רגישים על פרטי אשראי,חשבון בנק וכו'.לכן נשתמש בpay-pal :שירות שמאפשר לשלם מבלי לחשוף את הפרטים הפיננסים של הצרכן.  
+  Significant Risk: Security problem. Exposing sensitive data of credit card details. 
+To avoid that risk we will use PayPal- a system that support online money transfer in an easy,quick and safe way  
 
 * **יצירת קטלוג**        
 סיכון עיקרי: הנתונים יתבלבלו כמו מחירי השעון או שיצוג המחיר בשעה שרוצים לתת שעון כמתנה.  
