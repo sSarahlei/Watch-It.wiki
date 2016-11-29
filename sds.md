@@ -50,7 +50,7 @@ This Document will describe the system architecture.
 
   
 ***  
-**3. שמירת נתונים \ אחסון - Persistence**  
+**Persistence:**  
 נשתמש בשני צורות אחסון נתונים:  
 MONGO:  
 ניצור מודל עבור האובייקטים הבאים:  
@@ -71,11 +71,11 @@ Item
 
 
 
-**דרישות לא פונקציונליות**
+**Non-functional requirments**
 
 ***
 
-**תיעוד**  
+**System Primary Documentation:**  
 [Documentation](https://github.com/sSarahlei/Watch-It/blob/master/Documentation.pdf)
 
 
