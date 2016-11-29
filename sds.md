@@ -31,8 +31,8 @@ We will write a strong and efficient code to avoid this problem.
 Significant risk:  We have not yet had experience writing web-based full stack. Through the prototype we build and the   services provided by the supplier (eg data storage) we'll be able to provide major functionality soon.   
       
 * **Authorizations Management**  
-סיכון עיקרי:ההרשאות לא יגודרו וינוהלו כראוי ואז הלקוח\המנהל יכנסו לאזור לו להם ויעשו בו נזקים משמעותיים וכן מידע חסוי     יכול לצאת החוצה. לשם כך נוסיף login לצרכן וlogin למנהל.  
-  
+Significant Risk: Permissions will not be defined and managed properly.Which will allow buyer/manager access un- permitted areas which can cause great damage.  
+To avoid this problem we'll create separate login's for manager and buyers.  
 
   
 * **ההרשמה log-in מערכת** - אפליקציית האינטרנט מאפשרת login למשתמש והן למנהל.   
