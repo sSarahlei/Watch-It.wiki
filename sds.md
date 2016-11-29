@@ -61,15 +61,15 @@ signifacant risk: the details can get messed up, like- the watches price, while 
 We will use two forms of data storage:  
 MONGO:
 We will create a model for the following objects:  
-watch  
-message  
-order  
-firma  
-user  
+watch-ID,firm,price,updateDate,Details    
+message-ID,header,content,sender  
+order-ID,date,watch,name,numCard,datecard,sum  
+firma-ID,name,percents  
+user-ID,name,password  
 WEB STORAGE:  
 ניצור מודל עבור האובייקטים הבאים:  
-shoppping cart  
-Item  
+shoppping cart-items[]  
+Item-IDWatch  
 
 
 ***  
