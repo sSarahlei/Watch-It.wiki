@@ -42,7 +42,7 @@ To avoid this problem we'll create separate login's for manager and buyers.
   Significant Risk: Security problem. Exposing sensitive data of credit card details. 
 To avoid that risk we will use PayPal- a system that support online money transfer in an easy,quick and safe way  
 
-* **יצירת קטלוג**        
+* **Creating Catalog**        
 סיכון עיקרי: הנתונים יתבלבלו כמו מחירי השעון או שיצוג המחיר בשעה שרוצים לתת שעון כמתנה.  
 בשביל לתור את זה נדאג לכתוב פונקצינוליות ברורה וחזקה שתדאג לכך שמקרים כאלה לא יתממשו.
        
