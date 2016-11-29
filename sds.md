@@ -83,18 +83,18 @@ Item
 ***
 
 
-**תרשימי תיכון:**      
+**UML diagrams:**      
 [Deployment Diagram](https://github.com/sSarahlei/Watch-It/blob/master/deployment%20diagram.png)    
 [Sequence Diagram](https://github.com/sSarahlei/Watch-It/blob/master/statechart.png)      
 [CRC Cards & Class](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)    
 
-**ניהול סיכונים**  
+**Risk management**  
 [Risk managment](https://github.com/sSarahlei/Watch-It/blob/master/RiskManagment.docx) 
 
-**מדריך למשתמש:**  
-[user manual](cc)    
+ 
+* [user manual](cc)    
 
-**תוצאות סקר תיכון**  
-[survey results](cc)
+
+* [survey results](cc)
 
 
