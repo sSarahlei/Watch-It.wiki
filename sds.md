@@ -23,8 +23,10 @@ This Document will describe the system architecture.
   
 * **Database management for watches in the context of: Search for a watch, order a watch**    
 Significant risk: Most of the team has yet to experience Managing DB and we must ensure that the data will be updated, in   order to avoid errors when ordering.To avoid that we will maintain and update the database frequently.  
-* **מהירות וביצועים**  
-סיכון עיקרי: אם המערכת לא תגיב במהירות והדפים יטענו בצורה איטית חווית המשתמש(UX) תיפגע ופחות אנשים ירצו להשתמש באפלקציה,מהשיכול לגרום  לקריסה של העסק. 
+* **Speed and Performance**  
+Significant risk: If the system does not respond quickly and pages upload slowly athe user's experience (UX) can be hurt   and fewer people will want to use the app,which could bring to the collapse of the business.    
+We will write a strong and efficient code to avoid this problem.  
+
 * **גישה מבוססת ווב על בסיס ספק PaaS למשל Microsoft Azure.**  
 סיכון עיקרי:  טרם התנסינו בכתיבת מחסנית מליאה מבוססת ווב. באמצעות אב-הטיפוס שאנחנו בונים והשרותים הניתנים ע"י הספק   (כגון אחסון נתונים) נוכל לספק פונקציונליות עיקרית בהקדם . 
       
