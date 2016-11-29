@@ -95,9 +95,15 @@ Item
 ***
 
 
-**UML diagrams:**      
+**UML diagrams:**  
+
+Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.        
 [Deployment Diagram](https://github.com/sSarahlei/Watch-It/blob/master/deployment%20diagram.png)    
-[Sequence Diagram](https://github.com/sSarahlei/Watch-It/blob/master/statechart.png)      
+    
+[Sequence Diagram](https://github.com/sSarahlei/Watch-It/blob/master/statechart.png)    
+
+CRC Cards: show the class responsibilities and other classs connection.    
+     
 [CRC Cards & Class](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)    
 
 **Risk management**  
