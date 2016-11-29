@@ -51,9 +51,10 @@ This Document will describe the system architecture.
   
 ***  
 **Persistence:**  
-נשתמש בשני צורות אחסון נתונים:  
-MONGO:  
-ניצור מודל עבור האובייקטים הבאים:  
+  
+We will use two forms of data storage:  
+MONGO:
+We will create a model for the following objects:  
 watch  
 message  
 order  
