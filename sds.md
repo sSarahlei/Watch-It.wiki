@@ -85,7 +85,7 @@ Item
 
 **תרשימי תיכון:**      
 [Deployment Diagram](https://github.com/sSarahlei/Watch-It/blob/master/deployment%20diagram.png)    
-[State Chart](cc)      
+[Sequence Diagram](https://github.com/sSarahlei/Watch-It/blob/master/statechart.png)      
 [CRC Cards & Class](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)    
 
 **ניהול סיכונים**  
