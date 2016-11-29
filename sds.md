@@ -35,9 +35,12 @@ Significant Risk: Permissions will not be defined and managed properly.Which wil
 To avoid this problem we'll create separate login's for manager and buyers.  
 
   
-* **ההרשמה log-in מערכת** - אפליקציית האינטרנט מאפשרת login למשתמש והן למנהל.   
-סיכון עיקר: הסיכון במסירת מידע רגיש לאנשים שלא צריכים לקבל את הגישה אליו.ניצור sign-up כשכבה נוספת להגנה. 
-   
+* **Registration- log-in**  
+
+The Web app lets user and administrator login.  
+The main risk: handing  sensitive information oto people who do not need to have access to it.to solve this we will create   a sign-up as another layer of protection.  
+
+
 * **Payment via Credit Card**    
   Significant Risk: Security problem. Exposing sensitive data of credit card details. 
 To avoid that risk we will use PayPal- a system that support online money transfer in an easy,quick and safe way  
