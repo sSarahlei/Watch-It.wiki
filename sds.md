@@ -45,7 +45,7 @@ To avoid that risk we will use PayPal- a system that support online money transf
 * **Creating Catalog**        
 signifacant risk: the details can get messed up, like- the watches price, while its wanted to be without the price when giving it as a gift. to solve this, we will write  a strong functionality that will avoid this problem.   
 
-* **  Contacting via email  **   
+* **Contacting via email**   
  Significant  risk: because in purchasing a watch sensitive information may leak. the solution to this risk is to use     encryption software (freeware) designed PGP to encrypt content.    
  **Note:** This is a low priority risk we will take care of it only if we have time.    
  
