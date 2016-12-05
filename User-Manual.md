@@ -14,7 +14,12 @@ watch-It is a web site that allows you to buy the watch that meets all your need
    2. Enter a single product page where you will get forther information about the product, view more pictures...
    3. Add a product to your shopping cart.
    4. Place an order.
-   5. contact us.
+   5. Contact us.
+   6. Create a catalog of your own witch will not include prices and downlowd it so you can send it to the one you choose to buy a present for.
+
+## Reporting bugs ## 
+if you find any problem or bug with the site please make sure to let us know about it through 'contact us' and set the title to 'Bug/Problem'.
+
 
 
 
