@@ -15,8 +15,10 @@ Update [User Manual](User Manual) with basic information
 Setup MongoDB  
 Create Database mock documents for development  
 
+***
+
 ### Iteration 1 Planning
-**Tasks:** 
+**Tasks:**   
 Create Watch Database    
  Managing Permissions for consumer and manager(login)  
  Manager :Add company  
