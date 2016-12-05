@@ -1,4 +1,4 @@
-# **.Zero Feature Release**
+# **Zero Feature Release**
 
 **Table of Contents  **
 
