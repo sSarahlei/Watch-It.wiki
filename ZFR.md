@@ -15,7 +15,7 @@ Update [User Manual](User Manual) with basic information
 Setup MongoDB  
 ***
 ### Prototype
-the prototype contain primary views for the appliction
+The prototype contain primary views for the application.   
 [prototype]()
 
 
