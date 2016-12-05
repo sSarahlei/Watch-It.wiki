@@ -8,7 +8,3 @@
   
 
 
-Wiki page  
-Create a Minimum Viable Product to show the client and receive initial feedback  
-
-**Required systems:  **
