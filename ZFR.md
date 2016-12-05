@@ -16,6 +16,15 @@ Setup MongoDB
 Create Database mock documents for development  
 
 ### Iteration 1 Planning
+**Tasks:** 
+Create Watch Database    
+ Managing Permissions for consumer and manager(login)  
+ Manager :Add company  
+ Manager :Add/Delete watch    
+ Manager :Update watch details  
+ 
+
+**Validation:**  
 [Wiki page](iteration 1)     
 
 
