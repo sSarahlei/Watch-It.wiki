@@ -2,9 +2,10 @@
 
 **Table of Contents**
 
-Product Backlog]  
-Iteration Conclusion  
-Iteration 1 Planning   
+* Product Backlog  
+* Prototype
+* Iteration Conclusion   
+* Iteration 1 Planning     
 
 ***
 ## [Product Backlog](https://github.com/sSarahlei/Watch-It/issues)
