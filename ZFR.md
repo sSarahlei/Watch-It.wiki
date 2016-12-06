@@ -14,6 +14,7 @@
 **Iteration Conclusion**
 
 Update [User Manual](User Manual) with basic information    
+[Manager Manual]()
 Setup MongoDB  
 ***
 ### Prototype
@@ -32,7 +33,7 @@ Create Watch Database
  Manager :Update watch details  
  
 
-**Validation:**  
+
 [Wiki page](iteration 1)     
 
 
