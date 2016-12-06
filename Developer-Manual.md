@@ -41,4 +41,4 @@ API folder - all the points that the user does not appeal to them directly. Comp
 
 ## Bugs
 
-User report to us about bugs via email.
+Userד report to us about bugs via email.
