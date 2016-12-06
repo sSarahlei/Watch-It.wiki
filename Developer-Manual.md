@@ -4,10 +4,12 @@ The code is managed on 'github', and is written with the following languages:
 
 ### Server
 Node.js
+
 ### Client
- *Angular
- *HTML
- *CSS
+ * Angular
+ * HTML
+ * CSS
+
 ### DB
 MongoDB
 
