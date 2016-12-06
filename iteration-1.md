@@ -12,12 +12,20 @@ The whole team
 [Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)  
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)  
 
-## Screenshots before Iteration    
+### Screenshots before Iteration    
 ![Screenshots before Iteration](https://github.com/sSarahlei/Watch-It/blob/master/screenshotb4.jpg)     
-## Screenshots after Iteration    
+### Screenshots after Iteration    
 
 ###Necessary diagram for iteration implementation:  
 [class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)
+
+## **Accumulated Completion Points:**
+
+Renovation Project Page - 13 Points
+Basic Dashboard Page - 21 Points
+Basic Chat System - 13 Points
+Create Database Methods - 13 Points
+Total: 60
  
 
 
