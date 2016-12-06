@@ -10,6 +10,8 @@
 ***
 ## [Product Backlog](https://github.com/sSarahlei/Watch-It/issues)
 ## [Version Control]()
+The prototype contain primary views for the application.     
+[prototype]()
 
 **Iteration Conclusion**
 
@@ -17,12 +19,9 @@ Update [User Manual](User Manual) with basic information
 [Developer Manual](Developer Manual)  
 Setup MongoDB  
 ***
-### Prototype
-The prototype contain primary views for the application.   
-[prototype]()
 
 
-***
+
 
 ### Iteration 1 Planning
 **Tasks:**   
