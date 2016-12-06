@@ -37,7 +37,7 @@ API folder - all the points that the user does not appeal to them directly. Comp
  * views
 
 ## Compilation & Running
-We will compile and run the code in visual studio(this might change).  
+We will compile and run the code in visual studio(this might change) and in the web console.  
 
 
 
