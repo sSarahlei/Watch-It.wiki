@@ -23,11 +23,12 @@ We will test our code using manual testing. Depending on these tests ,we will ch
 
 ## **Accumulated Completion Points:**
 
-Renovation Project Page - 13 Points
-Basic Dashboard Page - 21 Points
-Basic Chat System - 13 Points
-Create Database Methods - 13 Points
-Total: 60
+Create Watch Database-20 points  
+Managing Permissions for consumer and manager(login)-25 points  
+Manager :Add company-5 points  
+Manager :Add/Delete watch -5 points  
+Manager :Update watch details-5 points  
+Total: 60  
  
 
 
