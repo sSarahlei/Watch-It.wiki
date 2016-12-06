@@ -1,3 +1,7 @@
+## Code access
+
+Watch-It repository can be found here. Watch-It project is using git as the version control. Last version of our code (master branch) can be reached here in this repository. To get the code the first time you should use the clone. To update the code, you need to use pull.
+
 ## Project code
 
 The code is managed on 'github', and is written with the following languages:
