@@ -28,10 +28,10 @@ Redistribution and use in source and binary forms, with or without modification,
 
 API folder - all the points that the user does not appeal to them directly. Computer-to-computer
 
- *controllers
- *css
- *js
- *views
+ * controllers
+ * css
+ * js
+ * views
 
 ## Compilation & Running
 
