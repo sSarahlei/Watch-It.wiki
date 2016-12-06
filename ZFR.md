@@ -9,9 +9,12 @@
 
 ***
 ## [Product Backlog](https://github.com/sSarahlei/Watch-It/issues)
+
 ## [Version Control]()
 The prototype contain primary views for the application.     
-[prototype]()
+[prototype](https://github.com/sSarahlei/Watch-It/tree/master/client)  
+
+***
 
 **Iteration Conclusion**
 
