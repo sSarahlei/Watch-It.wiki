@@ -46,4 +46,4 @@ For example Chrome's 'Inspect Element' to debug within a browser (javascript, ht
 
 ## Bugs
 
-Userד report to us about bugs via email.
+Users report to us about bugs via email.
