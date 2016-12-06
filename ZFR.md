@@ -12,7 +12,7 @@
 
 ## [Version Control]()
 The prototype contain primary views for the application.     
-[prototype](https://github.com/sSarahlei/Watch-It/tree/master/client)  
+[client prototype](https://github.com/sSarahlei/Watch-It/tree/master/client)  
 
 ***
 
