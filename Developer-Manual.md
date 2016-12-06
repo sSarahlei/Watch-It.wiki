@@ -39,7 +39,9 @@ API folder - all the points that the user does not appeal to them directly. Comp
 
 ## Compilation & Running
 
-## Checking
+## How to debug the project:
+
+For example Chrome's 'Inspect Element' to debug within a browser (javascript, html and css debugging).
 
 ## New version
 
