@@ -16,7 +16,7 @@ The whole team
 ## Screenshots after Iteration    
 
 ###Necessary diagram for iteration implementation:  
-(https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)
+[class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)
  
 
 
