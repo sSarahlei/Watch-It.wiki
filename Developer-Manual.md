@@ -50,4 +50,5 @@ For example Chrome's 'Inspect Element' to debug within a browser (javascript, ht
 
 ## Bugs
 
-Users report to us about bugs via email.
+Users report to us about bugs via email.  
+We can report bugs to each other through the issues(labels).
