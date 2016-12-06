@@ -12,7 +12,8 @@ The whole team
 [Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)  
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)  
 
-## ![Screenshots before Iteration](https://github.com/sSarahlei/Watch-It/blob/master/screenshotb4.jpg)     
+## Screenshots before Iteration    
+![Screenshots before Iteration](https://github.com/sSarahlei/Watch-It/blob/master/screenshotb4.jpg)     
 ## Screenshots after Iteration    
 
 ###Necessary diagram for iteration implementation:  
