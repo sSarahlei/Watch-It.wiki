@@ -1,3 +1,15 @@
+## **Table of Contents**
+
+Iteration Goals  
+Iteration Roles  
+ Current Tasks    
+Screenshots before Iteration
+Screenshots after Iteration  
+Accumulated Completion Points  
+Team Meetings / User feedback / Weekly Summaries  
+Iteration Conclusion  
+Code Review  
+
 ## Iteration goals:  
 In this iteration we have 3 to goals:  
 * creating the watch DB    
