@@ -1,1 +1,14 @@
-### Table of Contents
+# Iteration goals:  
+In this iteration we have 3 to goals:  
+* creating the watch DB    
+* Dealing with manager side functionality   
+* Managing permissions.
+  
+# Iteration Roles:  
+The whole team  
+
+## Current Tasks:
+
+[Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)
+[Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)
+
