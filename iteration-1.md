@@ -12,7 +12,7 @@ The whole team
 [Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)  
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)  
 
-#  Screenshots before Iteration  
-# Screenshots after Iteration  
+## Screenshots before Iteration     
+## Screenshots after Iteration    
 
 
