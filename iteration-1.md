@@ -17,7 +17,9 @@ The whole team
 ### Screenshots after Iteration    
 
 ###Necessary diagram for iteration implementation:  
-[class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)
+[class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)  
+##Testing  
+We will test our code using manual testing. Depending on these tests ,we will change and improve the code. 
 
 ## **Accumulated Completion Points:**
 
