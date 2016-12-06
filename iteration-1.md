@@ -9,6 +9,6 @@ The whole team
 
 ## Current Tasks:
 
-[Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)
-[Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)
+[Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)  
+[Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)  
 
