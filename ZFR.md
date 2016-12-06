@@ -13,8 +13,8 @@
 
 **Iteration Conclusion**
 
-Update [User Manual](User Manual) with basic information    
-[Manager Manual]()
+Update [User Manual](User Manual) with basic information      
+[Manager Manual]()  
 Setup MongoDB  
 ***
 ### Prototype
