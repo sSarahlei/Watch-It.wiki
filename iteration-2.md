@@ -9,9 +9,10 @@ in this iteration we have 4 goals:
 The whole team.
 ## Current Tasks
 [Open Issues](https://github.com/sSarahlei/Watch-It/issues?q=is%3Aopen+is%3Aissue+label%3Aready+milestone%3A%22iteration+2%22)
+
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)
 ## Screenshot Before Iteration
-![](a.PNG)
+
 ## Screenshot after iteration
 ## Testing
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
