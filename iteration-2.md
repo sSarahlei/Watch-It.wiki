@@ -19,7 +19,10 @@ We will test our code using manual testing. Depending on these tests ,we will ch
 Local tests only.
 ## Accumulated Completion Points:
 Display watch details-10 pts
+
 Sort watches-25 pts
+
 Search watch-25 pts
+
 Total:60 pts.
 ## Next Iteration
