@@ -4,3 +4,5 @@ in this iteration we have 4 goals:
 * Display watch details
 * Sort watches
 * Search for watch
+## iteration roles
+the whole team
