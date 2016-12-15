@@ -25,7 +25,7 @@ The whole team
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)  
 
 ### Screenshots before Iteration    
-![Screenshots before Iteration](https://github.com/sSarahlei/Watch-It/blob/master/screenshotb4.jpg)     
+![](https://github.com/sSarahlei/Watch-It/blob/master/screenshort_before_it2.PNG)    
 ### Screenshots after Iteration    
 
 ###Necessary diagram for iteration implementation:  
