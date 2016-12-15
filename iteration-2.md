@@ -12,7 +12,7 @@ The whole team.
 
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)
 ## Screenshot Before Iteration
-
+![](https://github.com/sSarahlei/Watch-It/projects/2)
 ## Screenshot after iteration
 ## Testing
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
