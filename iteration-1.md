@@ -44,9 +44,16 @@ Creating 1 page app using angular -10 Points
 Translating views into Hebrew and RTL-10 Points  
 Total: 60     
 
-### Team Meetings:
+## Team Meetings:
 
-Mid-Iteration Meeting:  
+**Mid-Iteration Meeting:  **
+* Completed transforming application to 1 page app using ng-route module.  
+* Completed creating Manager views.  
+
+**The rest of the iteration will focus on:**  
+* Polishing the Client views       
+* Writing Documentation of the current and next iteration    
+* Merging all the work and fixing resulting bugs.    
 
 
  
