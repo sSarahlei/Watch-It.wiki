@@ -46,6 +46,7 @@ Total: 60
  
 ###Iteration Conclusion:  
 * All goals were achieved.  
-* All the features we have planned were written.  
+* All the features we have planned were written.   
+ 
 ### Next Iteration  
 [Iteration 2](https://github.com/sSarahlei/Watch-It/wiki/iteration-2)
