@@ -10,9 +10,10 @@ Team Meetings / User feedback / Weekly Summaries
 Iteration Conclusion  
 Code Review  
 
-## Iteration goals:  
-Creating manager interface 
-
+## Iteration goals:    
+Creating manager interface   
+Creating 1 page app using angular  
+Translating views into Hebrew and RTL
   
 ## Iteration Roles:  
 chedva - Documents of next iteration     
@@ -30,7 +31,7 @@ sara-Routing
 ### Screenshots before Iteration    
 ![](https://github.com/sSarahlei/Watch-It/blob/master/before_it2_snapshot.PNG)
 ### Screenshots after Iteration    
-
+![](https://github.com/sSarahlei/Watch-It/blob/master/after%20it1.PNG)
 ###Necessary diagram for iteration implementation:  
 [class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)  
 ##Testing  
