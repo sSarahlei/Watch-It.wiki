@@ -17,9 +17,9 @@ Translating views into Hebrew and RTL
   
 ## Iteration Roles:  
 chedva - Documents of next iteration     
-zehava-Design views    
-adina-Design views     
-tzofia-Design views     
+zehava-Create Manager views    
+adina-Create Manager views     
+tzofia-Finish client's views     
 racheli-Documents of iteration1  
 sara-Routing  
 
