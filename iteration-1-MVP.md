@@ -31,7 +31,7 @@ sara-Routing
 ### Screenshots before Iteration    
 ![](https://github.com/sSarahlei/Watch-It/blob/master/snapshot%20before%20it1.PNG)
 ### Screenshots after Iteration    
-![](https://github.com/sSarahlei/Watch-It/blob/master/after%20it1.PNG)
+![](https://github.com/sSarahlei/Watch-It/blob/master/after.png)
 ###Necessary diagram for iteration implementation:  
 [class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)  
 ##Testing  
