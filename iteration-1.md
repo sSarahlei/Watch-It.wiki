@@ -6,7 +6,7 @@ Iteration Roles
 Screenshots before Iteration
 Screenshots after Iteration  
 Accumulated Completion Points  
-Team Meetings / User feedback / Weekly Summaries  
+Team Meetings   
 Iteration Conclusion  
 Code Review  
 
@@ -42,7 +42,13 @@ We will test our code using manual testing. Depending on these tests ,we will ch
 Creating manager interface -40 Points    
 Creating 1 page app using angular -10 Points   
 Translating views into Hebrew and RTL-10 Points  
-Total: 60  
+Total: 60     
+
+### Team Meetings:
+
+Mid-Iteration Meeting:  
+
+
  
 ###Iteration Conclusion:  
 * All goals were achieved.  
