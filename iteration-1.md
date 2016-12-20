@@ -11,13 +11,16 @@ Iteration Conclusion
 Code Review  
 
 ## Iteration goals:  
-In this iteration we have 3 to goals:  
-* creating the watch DB    
-* Dealing with manager side functionality   
-* Managing permissions.
+Creating manager interface 
+
   
 ## Iteration Roles:  
-The whole team  
+chedva - planning The next iteration   
+zehava-Design view  
+adina-Design view   
+ctzofia-Design view   
+racheli-iteration1
+sara-Routing
 
 ## Current Tasks:
 
