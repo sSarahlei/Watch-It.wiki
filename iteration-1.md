@@ -25,7 +25,7 @@ sara-Routing
 
 ## Current Tasks:
 
-[Open Issues](https://github.com/sSarahlei/Watch-It/milestone/3)  
+[Open Issues](https://github.com/sSarahlei/Watch-It/milestone/6)
 [Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)  
 
 ### Screenshots before Iteration    
