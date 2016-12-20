@@ -12,14 +12,14 @@ Code Review
 
 ## Iteration goals:    
 Creating manager interface   
-Creating 1 page app using angular  
+Creating single page application using angular  
 Translating views into Hebrew and RTL
   
 ## Iteration Roles:  
 chedva - Documents of next iteration     
 zehava-Design views    
 adina-Design views     
-ctzofia-Design views     
+tzofia-Design views     
 racheli-Documents of iteration1  
 sara-Routing  
 
