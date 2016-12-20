@@ -15,12 +15,12 @@ Creating manager interface
 
   
 ## Iteration Roles:  
-chedva - planning The next iteration   
-zehava-Design view  
-adina-Design view   
-ctzofia-Design view   
-racheli-iteration1
-sara-Routing
+chedva - Documents of next iteration     
+zehava-Design view    
+adina-Design view     
+ctzofia-Design view     
+racheli-Documents of iteration1  
+sara-Routing  
 
 ## Current Tasks:
 
