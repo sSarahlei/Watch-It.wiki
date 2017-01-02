@@ -1,9 +1,10 @@
 ##  Iteration Goals
 in this iteration we have 4 goals:
-* Zoom on image
+* Order a watch
 * Display watch details
 * Sort watches
-* Search for watch
+* Create a catalog
+* contact
 
 ## Iteration Roles
 The whole team.
