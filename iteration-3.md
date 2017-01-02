@@ -31,4 +31,4 @@ Contact-15 pts
 
 Total:60 pts.
 ## Next Iteration
-![https://github.com/sSarahlei/Watch-It/wiki/iteration-4](iteration 4)
+[iteration 4](https://github.com/sSarahlei/Watch-It/wiki/iteration-4)
