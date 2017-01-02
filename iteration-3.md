@@ -9,9 +9,9 @@ in this iteration we have 4 goals:
 ## Iteration Roles
 The whole team.
 ## Current Tasks
-[Open Issues](https://github.com/sSarahlei/Watch-It/issues?q=is%3Aopen+is%3Aissue+label%3Aready+milestone%3A%22iteration+2%22)
+[open issues](https://github.com/sSarahlei/Watch-It/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
 
-[Main Task Panel](https://github.com/sSarahlei/Watch-It/projects/2)
+[Main Task Pannel](https://github.com/sSarahlei/Watch-It/projects/2)
 ## Screenshot Before Iteration
 ![](https://github.com/sSarahlei/Watch-It/blob/master/screenshort_before_it2.PNG)
 ## Screenshot after iteration
@@ -19,11 +19,15 @@ The whole team.
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
 Local tests only.
 ## Accumulated Completion Points:
-Display watch details-10 pts
+Create a catalog-15 pts
 
-Sort watches-25 pts
+Display watch details-5 pts
 
-Search watch-25 pts
+Sort watches- 10 pts
+
+Order watch-15 pts
+
+Contact-15 pts
 
 Total:60 pts.
 ## Next Iteration
