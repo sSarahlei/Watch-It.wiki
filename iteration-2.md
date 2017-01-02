@@ -40,8 +40,13 @@ Managing Permissions for consumer and manager(login)-25 points
 Manager :Add company-5 points  
 Manager :Add/Delete watch -5 points  
 Manager :Update watch details-5 points  
-Total: 60  
+Total: 60   
  
+## Iteration Conclusion:  
+* All goals were achieved.  
+* All the features we have planned were written.   
+* Creating MongoDB for watches
+  
 
 ## Next Iteration
 [Iteration 3](https://github.com/sSarahlei/Watch-It/wiki/iteration-3)
