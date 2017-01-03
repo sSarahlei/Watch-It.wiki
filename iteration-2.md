@@ -42,9 +42,9 @@ Search DB-19 points
 Total: 60   
 
 ##Team meetings
-# Mid iteration meeting:
+###  Mid iteration meeting:
 DB was created using Mongodb.
-#The rest of iteration will focus on:
+###The rest of iteration will focus on:
 writing DB functionality.
 
 ## Iteration Conclusion:  
