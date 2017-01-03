@@ -14,7 +14,7 @@ Code Review
 In this iteration we have 3 to goals:  
 * creating the watch DB    
 * Dealing with manager side functionality   
-* Managing permissions.
+
   
 ## Iteration Roles:  
 The whole team  
@@ -27,25 +27,30 @@ The whole team
 ### Screenshots before Iteration    
 ![](https://github.com/sSarahlei/Watch-It/blob/master/before_it2_snapshot.PNG)
 ### Screenshots after Iteration    
-
-###Necessary diagram for iteration implementation:  
-[class diagram](https://github.com/sSarahlei/Watch-It/blob/master/UML.pdf)  
+![after iteration 2](https://github.com/sSarahlei/Watch-It/blob/master/before_it3.PNG)
+  
 ##Testing  
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code. 
 
 ## **Accumulated Completion Points:**
 
 Create Watch Database-20 points  
-Managing Permissions for consumer and manager(login)-25 points  
-Manager :Add company-5 points  
-Manager :Add/Delete watch -5 points  
-Manager :Update watch details-5 points  
+Update DB-7 points
+Delete from DB-7 points
+Add to DB-7 points
+Search DB-19 points
 Total: 60   
- 
+
+##Team meetings
+# Mid iteration meeting:
+DB was created using Mongodb.
+#The rest of iteration will focus on:
+writing DB functionality.
+
 ## Iteration Conclusion:  
 * All goals were achieved.  
 * All the features we have planned were written.   
-* Creating MongoDB for watches
+* DB and DB functionality were creates and tested. 
   
 
 ## Next Iteration
