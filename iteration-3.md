@@ -1,5 +1,5 @@
 ##  Iteration Goals
-in this iteration we have 5 goals:
+in this iteration we have 7 goals:
 * update companies function
 * login
 * displaying db in all costumer screens/all admin screens.
