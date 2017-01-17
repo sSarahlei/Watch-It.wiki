@@ -46,8 +46,8 @@ Contact-15 pts
 Total:60 pts.
   
 ##Team meetings
-####  connected to admin side and costumer side :
-DB was created using Mongodb.
+####  Mid iteration meeting:  
+connected to admin side and costumer side.  
 ####The rest of iteration will focus on:
 writing DB functionality .
 
