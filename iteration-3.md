@@ -44,5 +44,13 @@ Order watch-15 pts
 Contact-15 pts
 
 Total:60 pts.
+  
+##Team meetings
+####  connected to admin side and costumer side :
+DB was created using Mongodb.
+####The rest of iteration will focus on:
+writing DB functionality .
+
+
 ## Next Iteration
 [iteration 4](https://github.com/sSarahlei/Watch-It/wiki/iteration-4)
