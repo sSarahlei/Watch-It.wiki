@@ -9,9 +9,9 @@
   
  
   ## Iteration Roles
-chedva -update companies function- update db and show results on html page.      
-
-  
+chedva -update companies function- update db and show results on html page.   
+Insuring a safe payment with Pay-Pal.   
+    
 zehava,adina-login   
 tzofia-admin:  
        displaying db in all admin screens  
