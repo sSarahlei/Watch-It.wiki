@@ -12,4 +12,7 @@
 
 [Open Issues](https://github.com/sSarahlei/Watch-It/milestone/2)
 
-[Main Task Pannel](https://github.com/sSarahlei/Watch-It/projects/2)
+[Main Task Pannel](https://github.com/sSarahlei/Watch-It/projects/2)  
+
+## Screenshot Before Iteration
+![before iteration 3](https://github.com/sSarahlei/Watch-It/blob/master/before_it3.PNG)
