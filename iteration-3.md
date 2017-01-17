@@ -1,5 +1,5 @@
 ##  Iteration Goals
-in this iteration we have 4 goals:
+in this iteration we have 5 goals:
 * Order a watch
 * Display watch details
 * Sort watches
@@ -28,7 +28,10 @@ sara-connecting db to server
 ## Screenshot after iteration
 ## Testing
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code.
-Local tests only.
+Local tests only.  
+Validation to inserted new data:   
+the validation was done using Angular form validation,html required,and some manual testing.
+  
 ## Accumulated Completion Points:
 Create a catalog-15 pts
 
