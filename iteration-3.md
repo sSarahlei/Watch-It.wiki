@@ -3,7 +3,7 @@
 * displaying db on admin and costumer side.  
 * implementing and displaying CRUD functions on DB.  
 * authorizations management-Login for administrator and costumer. 
-* Safe payment Working out Pay-pal.  
+* Working out Pay-pal,and converting HTML file to PDF . 
 
 
   
