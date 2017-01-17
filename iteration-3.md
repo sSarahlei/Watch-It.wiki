@@ -1,15 +1,16 @@
 ##  Iteration Goals
 in this iteration we have 5 goals:
-* Order a watch
-* Display watch details
-* Sort watches
-* Create a catalog
-* contact
+* update companies function
+* login
+* displaying db in all costumer screens/all admin screens.
+* convert html to pfd
+* contact  
+* delete function in admin side.  
+* add to cart.  
 
 ## Iteration Roles
 chedva -update companies function- update db and show results on html page.      
-zehava-    
-adina-login   
+zehava,adina-login   
 tzofia-admin:  
        displaying db in all admin screens  
        delete function in admin side.  
