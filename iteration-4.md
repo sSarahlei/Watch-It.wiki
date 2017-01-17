@@ -6,6 +6,7 @@
 * Safe payment- connecting pay-pal  for last  iteration code to the right place.  
 * Creating a catalog of watches from html page  
 * Finshing touches on css etc.  
+* creating a filter for watches (sort by category).  
 
 
 **Current Tasks**
