@@ -1,13 +1,12 @@
-##  Iteration Goals
-in this iteration we have 7 goals:
-* update function in admin side.  
-* delete function in admin side.  
-* insert function in admin side.   
-* login
-* displaying db in all costumer screens/all admin screens.
-* convert html to pfd
-* contact  
-* add to cart function.  
+##  Iteration Goals  
+* connecting db to server.  
+* displaying db on admin and costumer side.  
+* implementing and displaying CRUD functions on DB.  
+* authorizations management-Login for administrator and costumer. 
+* Safe payment Working out Pay-pal.  
+
+
+  
  
   ## Iteration Roles
 chedva -update companies function- update db and show results on html page.      
