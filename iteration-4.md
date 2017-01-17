@@ -1,7 +1,15 @@
 **Iteration Goals**
 
-connecting db to server.  
-displaying db on admin and costumer side.  
-implementing and displaying CRUD functions on DB.  
-authorizations management-Login for administrator and costumer.
-Working out Pay-pal,and converting HTML file to PDF .  
+* completing login  
+* finshing touches and validations in admin side  
+* ordering a Watch in costumer side a
+* Safe payment- connecting pay-pal  for last  iteration code to the right place.  
+* Creating a catalog of watches from html page  
+* Finshing touches on css etc.  
+
+
+**Current Tasks**
+
+[Open Issues](https://github.com/sSarahlei/Watch-It/milestone/2)
+
+[Main Task Pannel](https://github.com/sSarahlei/Watch-It/projects/2)
