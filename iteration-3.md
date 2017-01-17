@@ -14,7 +14,7 @@ tzofia-admin:
        displaying db in all admin screens  
        delete function in admin side.  
 costumer:  
-add to cart- currently has a bug  
+add to cart    
 Displaying db images and information on all costumer screens.      
 racheli-convert html to pfd.   
 sara-connecting db to server    
