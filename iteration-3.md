@@ -7,7 +7,7 @@ in this iteration we have 5 goals:
 * contact
 
 ## Iteration Roles
-chedva -    
+chedva -update companies function- update db and show results on html page.      
 zehava-    
 adina-login   
 tzofia-admin:  
