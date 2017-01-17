@@ -7,7 +7,19 @@ in this iteration we have 4 goals:
 * contact
 
 ## Iteration Roles
-The whole team.
+chedva -    
+zehava-    
+adina-login   
+tzofia-admin:  
+       displaying db in all admin screens
+       delete function in admin side.
+
+costumer:
+add to cart- currently has a bug
+Displaying db images and information on all costumer screens.    
+racheli-convert html to pfd 
+sara-connecting db to server  
+     insert function in admin side with appropriate validation. 
 ## Current Tasks
 [open issues](https://github.com/sSarahlei/Watch-It/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
 
