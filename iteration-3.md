@@ -49,9 +49,15 @@ Total:60 pts.
   
 ##Team meetings
 ####  Mid iteration meeting:  
-connected to admin side and costumer side.  
-####The rest of iteration will focus on:
-writing DB functionality .
+ conclusions:  
+We managed  to display db details in admin side ,login in process,and pay-pal worked out though not used until costumer will be completed to that point.      
+
+####The rest of iteration will focus on:   
+Implementing CRUD functions on administrator side,displaying db in costumer side,finishing log-in,and working out   
+how to convert an html file to pdf(in order later to create a cataloge).  
+
+
+ .
 
 
 ## Next Iteration
