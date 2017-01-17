@@ -1,6 +1,7 @@
 **Iteration Goals**
 
 * completing login  
+* uploading images to server.  
 * finshing touches and validations in admin side  
 * ordering a Watch in costumer side a
 * Safe payment- connecting pay-pal  for last  iteration code to the right place.  
