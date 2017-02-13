@@ -72,7 +72,7 @@ Our goal is that in the end of this iteration we will fulfill our customer's req
   
 
 # Updated product documentation      
-## updated scenes: 
+## updated scenes:  
 administrator web-site:      
 * [main menu](https://github.com/sSarahlei/Watch-It/blob/master/main_admin.png)  
 * [managing watches ](https://github.com/sSarahlei/Watch-It/blob/master/admin_watches.png)   
