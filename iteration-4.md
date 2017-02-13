@@ -60,7 +60,23 @@ The rest of iteration will focus on:
 Implementing CRUD functions on administrator side,displaying db in costumer side,finishing log-in,and working out  
 how to convert an html file to pdf(in order later to create a cataloge).    
 
-## Updated product documentation  
+###  Updated product documentation      
+## updated scenes: 
+administrator web-site:   
+* main menu
+* managing watches  
+  
+shaonBacatalog website:  
+* watches display  
+* single watch information and display  
+* view pay-pal cart/add to pay-pal cart  
+* payment through pay-pal  
+* reciept   
+
+
+
+
+
 
 
 .
