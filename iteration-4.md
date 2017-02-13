@@ -115,10 +115,15 @@ We tried to involve all the team members  in the project,and when  each of the t
    
 3. Teamwork and cooperation is key to the success of the project - when each team member felt belonged  and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works better.
    
-4. 4.Flexibility - the software project is something that is very flexible, it is difficult to predict  how long a task will take and how long it takes to resolve a bug, so even if despite the early planning and dividing the time between the most specific tasks , there are changes or unexpected things that disrupt the schedule of the project,so we must  show flexibility and make the kind of rethinking and planning suited to the current conditions.  
+4.Flexibility - the software project is something that is very flexible, it is difficult to predict  how long a task will take and how long it takes to resolve a bug, so even if despite the early planning and dividing the time between the most specific tasks , there are changes or unexpected things that disrupt the schedule of the project,so we must  show flexibility and make the kind of rethinking and planning suited to the current conditions.  
 One of the things that were not so good in this project  is that we planned to much too the future. Explanation: Number of   times we wrote functions before needing them and  implemented them eventually in a way that  didn't suit us, and when we   needed these functions we had to write the code from scratch, which wasted of time and resources.  
 
-5. Working with customer-in this project we worked closely with the customer so the level of coordination expectations was   high ,when while working we set our priorities at the moment, so we got the best results. In addition, many times only during work we better understood what needed to be done according to the will of the client, and because working with him was close We could fulfill his expectations.       
+5. Working with customer-in this project we worked closely with the customer so the level of coordination expectations was   high ,when while working we set our priorities at the moment, so we got the best results. In addition, many times only during work we better understood what needed to be done according to the will of the client, and because working with him was close We could fulfill his expectations.   
+
+**Risks and Challenges**
+One of the biggest challenges was dealing correctly with the pressure of time, the project was  large and complex and   needed planning time and setting priorities in order to get the to important stuff in period of time that were given for them.  
+Another challenge was learning new tools and new technologies.We have been working with unfamiliar tools and  we have   gained much knowledge in them. What  helped us was the course lectures , exercise classes as well as many sites who    articles on these subjects and sites where solutions to problems we encountered during development.  
+Another challenge we faced was with  security problems, the project contains a lot of information and data protection that required protection.Cope with this challenge - explained above (at Data security).        
  
 
 
