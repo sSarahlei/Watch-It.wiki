@@ -27,6 +27,12 @@
 ## Screenshot Before Iteration
 ![before iteration 3](https://github.com/sSarahlei/Watch-It/blob/master/before_it3.PNG)  
 
+## Screenshot after Iteration  
+
+
+***
+
+
 ## Testing  
 
 We will test our code using manual testing. Depending on these tests ,we will change and improve the code. Local tests   only.  
