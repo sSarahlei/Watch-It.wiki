@@ -58,6 +58,9 @@ We managed to display db details in admin side ,login in process,and pay-pal wor
 The rest of iteration will focus on:  
 
 Implementing CRUD functions on administrator side,displaying db in costumer side,finishing log-in,and working out  
-how to convert an html file to pdf(in order later to create a cataloge).  
+how to convert an html file to pdf(in order later to create a cataloge).    
+
+## Updated product documentation  
+
 
 .
