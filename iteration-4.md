@@ -82,7 +82,10 @@ shaonBacatalog website:
 * [single watch information and display  ](https://github.com/sSarahlei/Watch-It/blob/master/single_watch_Display.png)  
 *[ view pay-pal cart/add to pay-pal cart](https://github.com/sSarahlei/Watch-It/blob/master/your_shopping_cart.png)    
 * [payment through pay-pal ](https://github.com/sSarahlei/Watch-It/blob/master/pay.png)  
-* [reciept   ](https://github.com/sSarahlei/Watch-It/blob/master/reciept.png)  
+* [reciept   ](https://github.com/sSarahlei/Watch-It/blob/master/reciept.png)   
+
+## Product durability and handling various malfunctions:  
+In this project there is a user interface where you can access the database and enter data for a new watch, a new company,   etc. We made sure the key fields  will be mandatory so that no partial information will be submitted, in addition we made   sure the data need to be synced data with other information will come from the database, so we will have less to treat inputs wrong. Eg: when inserting a watch one must enter a name for it.For this field we have imported the companies from database and thus spared unnecessary tests.  
 
 
 
