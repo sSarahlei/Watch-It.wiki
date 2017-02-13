@@ -104,7 +104,10 @@ In This site actually the purchase of watches is actually done, when the custome
 We tried to involve all the team members  in the project,and when  each of the team members felt part of the project she   invested accordingly. 
 
 ***
-## Development process   
+## Development process  
+The Length of each iteration  was more or less appropriate to  division of work, of course there were rounds busier than others , the last round was very busy and may have had to be extended.  
+The method of accumulating points helped us in setting priorities- what task are more important than others.   
+   
 
 ***
  
