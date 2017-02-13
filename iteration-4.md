@@ -97,12 +97,17 @@ In This site actually the purchase of watches is actually done, when the custome
 
 
 
-**Key lessons:**
+**Key lessons:**  
 1. Planning early, breaking tasks and setting time slices are the cornerstones of an  efficient development process-
  when the tasks  were planed thoughtfully  and was based on a single task derived from the previous one- performance was also faster   and more efficient.      
 2. Full coordination with the client optimizes the working process-  when we were working closely with our client, Both us and our client- could understand while working  how the service that the site provides work, what are our limitations and how to deal with them.    
 3. Teamwork and cooperation is key to the success of the project - when each team member felt belonged  and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works beer.   
-4. Flexibility - the software project is very flexible that it is difficult to predict how long a task will take and how long it will take to solve a particular bug and therefore sandwich 12.  
+4. Flexibility - the software project is very flexible that it is difficult to predict how long a task will take and how long it will take to solve a particular bug and therefore sandwich 12.     
+
+***
+## values of the Team: 
+We tried to involve all the team members  in the project ,and when  each of the team members felt part of the project the   investment was in accordance, and so was the result.  
+
 
 
 
