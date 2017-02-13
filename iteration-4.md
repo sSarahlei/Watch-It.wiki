@@ -104,7 +104,10 @@ In This site actually the purchase of watches is actually done, when the custome
 We tried to involve all the team members  in the project,and when  each of the team members felt part of the project she   invested accordingly. 
 
 ***
-   
+## Development process   
+
+***
+ 
 
 ## Reflecting on the project and the course:  
 **Key lessons:**  
