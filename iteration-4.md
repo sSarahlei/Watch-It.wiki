@@ -85,7 +85,24 @@ shaonBacatalog website:
 * [reciept   ](https://github.com/sSarahlei/Watch-It/blob/master/reciept.png)   
 
 ## Product durability and handling various malfunctions:  
-In this project there is a user interface where you can access the database and enter data for a new watch, a new company,   etc. We made sure the key fields  will be mandatory so that no partial information will be submitted, in addition we made   sure the data need to be synced data with other information will come from the database, so we will have less to treat inputs wrong. Eg: when inserting a watch one must enter a name for it.For this field we have imported the companies from database and thus spared unnecessary tests.  
+In this project there is a user interface where you can access the database and enter data for a new watch, a new company,   etc. We made sure the key fields  will be mandatory so that no partial information will be submitted, in addition we made   sure the data need to be synced data with other information will come from the database, so we will have less to treat inputs wrong. Eg: when inserting a watch one must enter a name for it.For this field we have imported the companies from database and thus spared unnecessary tests.    
+
+## Data Security    
+The project consists of two sites that run a parallelway , each one in with  its own rights, when their meeting point is   the database which is shared by both sites.Both sites require a high level of security.    
+**Administrator site**:In this site  information for watches managed .The site also provides user interface for managing   data.Of course information should be protected from unauthorized accesses the system, at presenting the information and manipulating it.  
+In This site we prevented the possibility of routing different addresses without proper authorization.  
+
+**ShaonBacatalog- watches shopping site :**  
+In This site actually the purchase of watches is actually done, when the customer enters his credit information system/pay-pal account details. Also here  information security is required for  payment information. This security is   provided to us by paypal service keeping the costumer's data in a encrypted form.
+
+
+
+Key lessons:
+Planning early, breaking tasks and setting time slices are the cornerstones of the development process as efficient and intelligent design was and was based on a single task derived friend's performance was also faster and more efficient.
+Full coordination with the client many optimizes the deboning work when we were working closely with their clients instead gives false We could also customer-while working to better understand how to service the site provides work, our limitations are and how to deal with them.
+Teamwork and cooperation is key to the success of the project - with each team member felt belonged to and connected to the project he spent most of his power tasks assigned to it leading to more efficient code and work better.
+Flexibility - the software project is very flexible that it is difficult to watch, hard grasped how long a task will take and how long it will take to solve a particular bug and therefore sandwich 12
+
 
 
 
