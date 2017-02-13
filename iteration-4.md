@@ -58,9 +58,11 @@ The rest of iteration will focus on:
 completing all the other tasks which include: filtering,login,finishing touches on dispaly css etc.
 Our goal is that in the end of this iteration we will fulfill our customer's requirments and complete our project.  
 
+
+***
   
 
-###  Updated product documentation      
+# Updated product documentation      
 ## updated scenes: 
 administrator web-site:      
 * [main menu](https://github.com/sSarahlei/Watch-It/blob/master/main_admin.png)  
