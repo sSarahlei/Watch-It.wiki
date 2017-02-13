@@ -106,7 +106,7 @@ We tried to involve all the team members  in the project,and when  each of the t
 ***
    
 
-## Development process  
+## Reflecting on the project and the course:  
 **Key lessons:**  
 1. Planning early, breaking tasks and setting time slices are the cornerstones of an  efficient development process-
  when the tasks  were planed thoughtfully  and was based on a single task derived from the previous one- performance was also faster   and more efficient.
