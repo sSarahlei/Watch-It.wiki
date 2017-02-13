@@ -125,7 +125,7 @@ One of the things that were not so good in this project  is that we planned to m
 
 **Risks and Challenges**  
 
-One of the biggest challenges was dealing correctly with the pressure of time, the project was  large and complex and   needed planning time and setting priorities in order to get the to important stuff in period of time that were given for them.  
+One of the biggest challenges was dealing correctly with the pressure of time, the project was  large and complex and   needed planning time and setting priorities in order to get to the important stuff in the period of time that was given for them.  
 Another challenge was learning new tools and new technologies.We have been working with unfamiliar tools and  we have   gained much knowledge in them. What  helped us was the course lectures , exercise classes as well as many sites who    articles on these subjects and sites where solutions to problems we encountered during development.  
 Another challenge we faced was with  security problems, the project contains a lot of information and data protection that required protection.Cope with this challenge - explained above (at Data security).        
  
