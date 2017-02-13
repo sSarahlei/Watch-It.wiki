@@ -28,7 +28,7 @@
 ![before iteration 3](https://github.com/sSarahlei/Watch-It/blob/master/before_it3.PNG)  
 
 ## Screenshot after Iteration  
-![ after iteration 4]( https://github.com/sSarahlei/Watch-It/blob/master/screen%20(4).jpg)
+![ after iteration 4]( https://github.com/sSarahlei/Watch-It/blob/master/screen%20(5).jpg)
 
 ***
 
