@@ -111,8 +111,12 @@ We tried to involve all the team members  in the project,and when  each of the t
 1. Planning early, breaking tasks and setting time slices are the cornerstones of an  efficient development process-
  when the tasks  were planed thoughtfully  and was based on a single task derived from the previous one- performance was also faster   and more efficient.      
 2. Full coordination with the client optimizes the working process-  when we were working closely with our client, Both us and our client- could understand while working  how the service that the site provides work, what are our limitations and how to deal with them.    
-3. Teamwork and cooperation is key to the success of the project - when each team member felt belonged  and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works beer.   
-4. Flexibility - the software project is very flexible that it is difficult to predict how long a task will take and how long it will take to solve a particular bug and therefore sandwich 12.      
+3. Teamwork and cooperation is key to the success of the project - when each team member felt belonged  and connected to the project she invested a lot of strength into the tasks assigned to her, leading to more efficient code that works better.
+   
+4. 4.Flexibility - the software project is something that is very flexible, it is difficult to predict  how long a task will take and how long it takes to resolve a bug, so even if despite the early planning and dividing the time between the most specific tasks , there are changes or unexpected things that disrupt the schedule of the project,so we must  show flexibility and make the kind of rethinking and planning suited to the current conditions.  
+One of the things that were not so good project and future projects we make emphasize on this point is to design a futuristic immediate explanation: The number of times we wrote functions before Sntzrcno them so we've implemented them eventually in a way that suits us and when Ntzrcno these functions we had to write the code from scratch, which made waste of time and resources.
+Working with customer-course of the project we worked closely with the customer and the level of coordination expectations were high when the job we set the priorities at the moment so we got the best results, in addition to many times only during work better understood what needed to be done according to the will of the client, and because working with him was linked We could fulfill his expectations.     
+ 
 
 
 
