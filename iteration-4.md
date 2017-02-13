@@ -51,7 +51,6 @@ creating a filter for watches (sort by category) -8 points
 
 Total:60 pts.  
 
-Team meetings
 
 ## Mid iteration meeting:
 
