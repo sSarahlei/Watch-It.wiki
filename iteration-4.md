@@ -4,8 +4,7 @@
 * uploading images to server.  
 * finshing touches and validations in admin side  
 * ordering a Watch in costumer side .
-* Safe payment- connecting pay-pal  for last  iteration code to the right place.  
-* Creating a catalog of watches from html page  
+* Safe payment- connecting pay-pal  for last  iteration code to the right place.    
 * Finshing touches on css etc.  
 * creating a filter for watches (sort by category).  
 
@@ -53,12 +52,13 @@ Team meetings
 ## Mid iteration meeting:
 
 conclusions:  
-We managed to display db details in admin side ,login in process,and pay-pal worked out though not used until costumer   will be completed to that point.  
+At this point we have completed theses tasks: finishing touches and validations in admin side  ,ordering a Watch in costumer side ,Safe payment- connecting pay-pal  for last  iteration code to the right place.      
 
-The rest of iteration will focus on:  
+The rest of iteration will focus on:    
+completing all the other tasks which include: filtering,login,finishing touches on dispaly css etc.
+Our goal is that in the end of this iteration we will fulfill our customer's requirments and complete our project.  
 
-Implementing CRUD functions on administrator side,displaying db in costumer side,finishing log-in,and working out  
-how to convert an html file to pdf(in order later to create a cataloge).    
+  
 
 ###  Updated product documentation      
 ## updated scenes: 
