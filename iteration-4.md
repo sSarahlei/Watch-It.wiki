@@ -63,15 +63,15 @@ how to convert an html file to pdf(in order later to create a cataloge).
 ###  Updated product documentation      
 ## updated scenes: 
 administrator web-site:   
-* main menu
-* managing watches  
+*[ main menu](https://github.com/sSarahlei/Watch-It/blob/master/main_admin.png)  
+* [managing watches ](https://github.com/sSarahlei/Watch-It/blob/master/admin_watches.png)   
   
 shaonBacatalog website:  
-* watches display  
-* single watch information and display  
-* view pay-pal cart/add to pay-pal cart  
-* payment through pay-pal  
-* reciept   
+*[ watches display  ](https://github.com/sSarahlei/Watch-It/blob/master/watch_display.png)  
+* [single watch information and display  ](https://github.com/sSarahlei/Watch-It/blob/master/single_watch_Display.png)  
+*[ view pay-pal cart/add to pay-pal cart](https://github.com/sSarahlei/Watch-It/blob/master/your_shopping_cart.png)    
+* [payment through pay-pal ](https://github.com/sSarahlei/Watch-It/blob/master/pay.png)  
+* [reciept   ](https://github.com/sSarahlei/Watch-It/blob/master/reciept.png)  
 
 
 
