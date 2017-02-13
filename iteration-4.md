@@ -35,15 +35,19 @@ the validation was done using Angular form validation,html required,and some man
 
 ## Accumulated Completion Points:
 
-Create a catalog-15 pts  
+completing login -15 points  
+   
+uploading images to server-16 points    
+ finshing touches and validations in admin side -3 points  
+ 
+ ordering a Watch in costumer side -7 points  
 
-Display watch details-5 pts  
+ Safe payment- connecting pay-pal - 10 point 
+    
+Finshing touches on css etc- 2 points  
 
-Sort watches- 10 pts  
-
-Order watch-15 pts  
-
-Contact-15 pts  
+creating a filter for watches (sort by category) -8 points     
+ 
 
 Total:60 pts.  
 
