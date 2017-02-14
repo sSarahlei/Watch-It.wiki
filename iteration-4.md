@@ -10,9 +10,9 @@
 
 **Iteration Roals**
 
-**chedva** -Ordering a watch on consumer side.      
+**chedva** -Ordering a watch on consumer side, finishing update function, iterating between watches.     
 **zehava,adina**-Finish login,and create a Filter for watches(by category,by price etc.)      
-**tzofia**-  completing the admin side,uploading images to server, dealing with dispalying watch information.  
+**tzofia**-  completing the admin side,uploading images to server,dealing with dispalying watch information.
 **racheli**-connecting to mlab and inserting real data into the database. (Creating a catalog.)   
 **sara**-add to cart,view cart and Payment through pay-pal. Styling the website.       
 
