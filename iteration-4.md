@@ -69,6 +69,12 @@ Our goal is that in the end of this iteration we will fulfill our customer's req
 
 
 ***
+
+## User manual
+[User Manual](https://github.com/sSarahlei/Watch-It/wiki/User-Manual)
+
+***
+
   
 
 # Updated product documentation      
